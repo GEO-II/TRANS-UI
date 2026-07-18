@@ -1,0 +1,11 @@
+TransUI
+Copyright (c) 2026 GEO_II
+
+All Rights Reserved.
+
+You may not:
+- redistribute this pack
+- modify and republish this pack
+- use assets from this pack in other projects
+
+without permission from the creator.
